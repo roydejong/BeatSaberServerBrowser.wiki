@@ -34,9 +34,9 @@ The discovery query packet is sent by the client as broadcast. The query packet 
 ### Response packet
 A receiving server can respond to the client by sending a packet back to the origin IP / port. The response packet should be structured as follows:
 
-| Reference name | Type | Description |
-| ------------------ | ----- | ------------- |
-| **`Prefix`** | `String` | Fixed prefix: `BssbDiscovery` |
+| Reference name | Type | Description | 
+| -------------- | ---- | ----------- | 
+| **`Prefix`** | `String` | Fixed prefix: `BssbDiscovery`
 | **`ProtocolVersion`** | `Int` | Discovery protocol version (1) |
 | **`ServerEndPoint`** | `NetEndPoint` | Dedicated server endpoint (LAN) |
 | **`ServerName`** | `String` | Server name |
