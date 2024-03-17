@@ -39,10 +39,10 @@ A receiving server can respond to the client by sending a packet back to the ori
 | **`Prefix`** | `String` | Fixed prefix: `BssbDiscovery` |
 | **`ProtocolVersion`** | `Int` | Discovery protocol version (1) |
 | **`ServerEndPoint`** | `NetEndPoint` | Dedicated server endpoint (LAN) |
-| **`PlayerCount`** | `Int` | Current player count |
 | **`ServerName`** | `String` | Server name |
 | **`ServerUserId`** | `String` | Game session ID / User ID of the server player |
 | **`GameModeName`** | `String` | Game mode description |
+| **`PlayerCount`** | `Int` | Current player count |
 | **`BeatmapLevelSelectionMask`** | `BeatmapLevelSelectionMask` | Controls which difficulties, modifiers and song packs can be selected | 
 | **`GameplayServerConfiguration`** | `GameplayServerConfiguration` | Controls player limit and gameplay settings | 
 
