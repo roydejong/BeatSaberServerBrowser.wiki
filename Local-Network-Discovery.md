@@ -46,4 +46,6 @@ A receiving server can respond to the client by sending a packet back to the ori
 | **`BeatmapLevelSelectionMask`** | `BeatmapLevelSelectionMask` | Controls which difficulties, modifiers and song packs can be selected | 
 | **`GameplayServerConfiguration`** | `GameplayServerConfiguration` | Controls player limit and gameplay settings | 
 
-All response fields are required and must be written for the packet to be read correctly.
+### Implementation notes
+- *All* response fields are required and must be written for the packet to be read correctly.
+- If a discovery request is received from the server's own LAN address, a loopback address should be returned for `ServerEndPoint`.
