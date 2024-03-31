@@ -52,4 +52,4 @@ A receiving server can respond to the client by sending a packet back to the ori
 
 ### Implementation notes
 - *All* response fields are required and must be written for the packet to be read correctly.
-- If a discovery request is received from the server's own LAN address, a loopback address should be returned for `ServerEndPoint`.
+- If a discovery request is received from a loopback address or the server's own LAN address, a loopback address should be returned for `ServerEndPoint`.
