@@ -45,8 +45,7 @@ A receiving server can respond to the client by sending a packet back to the ori
 | **`ServerName`** | `String` | Lobby name (usually user-defined) |
 | **`ServerUserId`** | `String` | Game session ID / User ID of the server player |
 | **`GameModeName`** | `String` | Game mode description |
-| **`
-| **`ServerTypeName`** | `String` | Server type for detail view (e.g. "BeatTogether") |`** | `String` | Server type for detail view (e.g. "BeatTogether") |
+| **`ServerTypeName`** | `String` | Server type for detail view (e.g. "BeatTogether") |
 | **`PlayerCount`** | `Int` | Current player count |
 | **`BeatmapLevelSelectionMask`** | `BeatmapLevelSelectionMask` | Controls which difficulties, modifiers and song packs can be selected | 
 | **`GameplayServerConfiguration`** | `GameplayServerConfiguration` | Controls player limit and gameplay settings | 
