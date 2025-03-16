@@ -19,7 +19,7 @@ While the in-game Server Browser is open, it will periodically send a UDP broadc
 Local servers are always shown first in the sort order. The server browser automatically refreshes regularly.
 
 ### Connecting
-When connecting to servers discovered on the local network, the Server Browser will utilize a **direct connection**. This means the master server is bypassed entirely and a internet connection may not be needed.
+When connecting to servers discovered on the local network, the Server Browser will utilize a **direct connection**. This means the master server is bypassed entirely and an internet connection may not be needed.
 
 An implementing game server must support unencrypted direct connections. The first packet received from such a connection will be a plain `IgnCon`-prefixed connection request from the game (references: see `IgnoranceConnectionManager` and `GameLiftClientConnectionRequestHandler`).
 
