@@ -30,9 +30,9 @@ The discovery query packet is sent by the client as broadcast. The query packet 
 | ------------------ | ----- | ------------- |
 | **`Prefix`** | `String` | Fixed prefix: `BssbDiscovery` | 
 | **`ProtocolVersion`** | `Int` | Discovery protocol version (1) | 
-| **`GameVersion`** | `String` | Beat Saber version (e.g. "1.35.0") - without underscore suffix| 
+| **`GameVersion`** | `String` | Beat Saber version (e.g. "1.40.3") - without underscore suffix| 
 
-A receiving server **SHOULD NOT** respond to a query packet from an incompatible game version.
+A receiving server **MUST NOT** respond to a query packet from an incompatible game version.
 
 ### Response packet
 A receiving server can respond to the client by sending a packet back to the origin IP / port. The response packet should be structured as follows:
