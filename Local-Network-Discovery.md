@@ -23,6 +23,8 @@ When connecting to servers discovered on the local network, the Server Browser w
 
 An implementing game server must support unencrypted direct connections. The first packet received from such a connection will be a plain `IgnCon`-prefixed connection request from the game (references: see `IgnoranceConnectionManager` and `GameLiftClientConnectionRequestHandler`).
 
+The server browser will always connect to the IP address that sent the discovery response packet, to the UDP port provided in the response packet.
+
 ### Query packet
 The discovery query packet is sent by the client as broadcast. The query packet is structured as follows:
 
@@ -41,7 +43,7 @@ A receiving server can respond to the client by sending a packet back to the ori
 | -------------- | ---- | ----------- | 
 | **`Prefix`** | `String` | Fixed prefix: `BssbDiscovery`
 | **`ProtocolVersion`** | `Int` | Discovery protocol version (1) |
-| **`ServerEndPoint`** | `NetEndPoint` | Dedicated server endpoint (LAN) |
+| **`Port`** | `Int` | UDP port for this game server / lobby instance |
 | **`ServerName`** | `String` | Lobby name (usually user-defined) |
 | **`ServerUserId`** | `String` | Game session ID / User ID of the server player |
 | **`GameModeName`** | `String` | Game mode description |
@@ -53,4 +55,3 @@ A receiving server can respond to the client by sending a packet back to the ori
 
 ### Implementation notes
 - *All* response fields are required and must be written for the packet to be read correctly.
-- If a discovery request is received from a loopback address or the server's own LAN address, a loopback address should be returned for `ServerEndPoint`.
