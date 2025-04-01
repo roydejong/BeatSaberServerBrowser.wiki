@@ -30,7 +30,7 @@ The discovery query packet is sent by the client as broadcast. The query packet 
 | ------------------ | ----- | ------------- |
 | **`Prefix`** | `String` | Fixed prefix: `BssbDiscovery` | 
 | **`ProtocolVersion`** | `Int` | Discovery protocol version (1) | 
-| **`GameVersion`** | `String` | Beat Saber version (e.g. "1.40.3") - without underscore suffix| 
+| **`GameVersion`** | `String` | Beat Saber version (e.g. "1.40.4") - without underscore suffix| 
 
 A receiving server **MUST NOT** respond to a query packet from an incompatible game version.
 
