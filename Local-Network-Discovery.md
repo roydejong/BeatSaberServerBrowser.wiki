@@ -1,5 +1,3 @@
-# DRAFT
-
 ## Introduction
 Server Browser (v1.5+) will perform local network discovery on the LAN via UDP broadcast, enabling clients to find running servers and connect to them. This may be particularly useful for LAN parties or, for example, in VR arcade settings.
 
